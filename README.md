@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# Recipe App
+
+React project with its recipe interface mounted from `src/component/Recipe` by `src/App.js`.
+
+## Getting started locally
+
+```bash
+npm ci
+npm start
+```
+
+Open http://localhost:3000 to view the recipe interface.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
